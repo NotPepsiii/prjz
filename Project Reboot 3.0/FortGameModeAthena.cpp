@@ -957,10 +957,10 @@ bool AFortGameModeAthena::Athena_ReadyToStartMatchHook(AFortGameModeAthena* Game
 
 		AllRebootVans.Free();
 
-		if (AmountOfBotsToSpawn != 0)
-		{
-			Bots::SpawnBotsAtPlayerStarts(AmountOfBotsToSpawn);
-		}
+		Bots::SpawnBotsAtPlayerStarts(99);
+
+		if (std::floor(Fortnite_Version) == 5)
+
 
 		if (std::floor(Fortnite_Version) == 5)
 		{
