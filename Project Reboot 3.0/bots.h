@@ -48,9 +48,9 @@ public:
 
 	static bool ShouldUseAIBotController()
 	{
-		return false;
 		return Fortnite_Version >= 11 && Engine_Version < 500;
 	}
+
 
 	static void InitializeBotClasses()
 	{
@@ -349,10 +349,9 @@ namespace Bots
 
 	static void SpawnBotsAtPlayerStarts(int AmountOfBots)
 	{
-		return;
-
 		auto GameState = Cast<AFortGameStateAthena>(GetWorld()->GetGameState());
 		auto GameMode = Cast<AFortGameModeAthena>(GetWorld()->GetGameMode());
+
 
 		static auto FortPlayerStartCreativeClass = FindObject<UClass>(L"/Script/FortniteGame.FortPlayerStartCreative");
 		static auto FortPlayerStartWarmupClass = FindObject<UClass>(L"/Script/FortniteGame.FortPlayerStartWarmup");
